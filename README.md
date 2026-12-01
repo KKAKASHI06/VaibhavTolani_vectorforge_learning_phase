@@ -23,6 +23,7 @@ g++ main.cpp VectorStore.cpp DistanceMetrics.cpp SearchEngine.cpp OperationLog.c
 Run:
 
 Windows:       .\main
+
 macOS/Linux:   ./main
 
 
@@ -56,4 +57,5 @@ g++ tests.cpp VectorStore.cpp DistanceMetrics.cpp SearchEngine.cpp OperationLog.
 Run:
 
 Windows:       .\tests
+
 macOS/Linux:   ./tests
